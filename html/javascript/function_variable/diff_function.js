@@ -13,5 +13,5 @@
 // add(7,7)
 
 // Way 3 arrow function
-let add = (a,b) =>console.log(a+b) //works for single line code only
-add(5,5)
+// let add = (a,b) =>console.log(a+b) //works for single line code only
+// add(5,5)
