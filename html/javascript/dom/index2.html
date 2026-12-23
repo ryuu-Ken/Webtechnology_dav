@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dom2</title>
+    </head>
+
+    <body>
+        <label>Password</label>
+        <input type="password" id="password"/>
+        <button id="showButton">Show</button>
+        <button id="hideButton">Hide</button>
+    </body>
+
+    <script>
+        const showButton = document.getElementById("showButton")
+        showButton.onclick = function(){
+            const passwordField = document.getElementById("password")
+            passwordField.type="text"
+        }
+
+        const hideButton = document.getElementById("hideButton")
+        hideButton.onclick = function(){
+            const passwordField = document.getElementById("password")
+            passwordField.type="password"
+        }
+    </script>
+</html>
