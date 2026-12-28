@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Oject in js</title>
+    </head>
+
+    <body>
+
+    </body>
+
+    <script>
+        let customer = {
+            name:"Ichigo",      // [ key, value ]
+            contact:983642876,
+            shoppingHistory:["Pen", "Pencil"],
+
+            getInfo: function(){
+                console.log("Information of the Customer:")
+                return `${this.name} \n${this.contact} \n${this.shoppingHistory}` 
+            }
+        }      
+
+        console.log(customer.name)
+        console.log(customer.shoppingHistory)
+        console.log(customer.shoppingHistory[1])
+        console.log(customer.contact)
+        console.log(customer.getInfo())
+        
+
+    </script>
+
+</html>
