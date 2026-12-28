@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Class DOM</title>
+    </head>
+
+    <body>
+        <p class="Selector">This is Black Myth Wukong.</p>
+        <div class="mydiv">I am inside the div tag.</div>
+    </body>
+
+    <script>
+        let element = document.getElementsByClassName("Selector")
+        console.log(element)
+        element[0].innerText=("Hello World.") // Need to give indexing of which class to make changes.
+
+        let apple = document.getElementsByClassName("mydiv")
+        apple[0].style.color="red"
+      
+        
+    </script>
+</html>

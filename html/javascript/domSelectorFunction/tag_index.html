@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Tag in DOM </title>
+    </head>
+
+    <body>
+        <p>This is first paragraph.</p>
+
+        <p>This is second paragraph.</p>
+    </body>
+
+    <script>
+        let element = document.getElementsByTagName("p")
+        console.log(element)
+        element[0].innerHTML = ("dfjklhdfash")    
+        element[0].style.color =('aqua')   
+
+        element[1].style.color = ('red')
+    </script>
+</html>
