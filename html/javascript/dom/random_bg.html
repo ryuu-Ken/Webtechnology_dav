@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Change backgroundcolor</title>
+    </head>
+
+    <body>
+        <button onclick="changeBackground()">Change Background</button>
+
+    </body>
+
+    <script>
+        function changeBackground(){
+            // for rgb
+            let red = Math.floor(Math.random()*256)  // Math random gives an random number
+            green = Math.floor(Math.random()*256) // Multiply by 256 so it will be 255
+            blue = Math.floor(Math.random()*256) // Use floor fuunction() so that it does it exceed value of 255
+            document.body.style.background="rgb("+red+","+green+","+blue+")"
+        }
+
+    </script>
+</html>
